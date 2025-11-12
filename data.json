@@ -1,0 +1,22 @@
+[
+        {
+        "kpi": "Sequence weight",
+        "value": 167,
+        "unit": "tons"
+        },
+        {
+        "kpi": "Sequence length",
+        "value": 15,
+        "unit": "tons"
+        },
+        {
+        "kpi": "GC content",
+        "value": 0.53,
+        "unit": "ratio"
+        },
+        {
+        "kpi": "N50",
+        "value": 50000,
+        "unit": "base pairs"
+        }
+    ]
